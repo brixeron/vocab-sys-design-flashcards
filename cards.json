@@ -1,0 +1,484 @@
+[
+  {
+    "id": "sd-001-what-001",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "Functional vs non-functional requirements?",
+    "front_uk": "Чим відрізняються FR і NFR?",
+    "back": "FR specifies behavior; NFR specifies quality or operating conditions.",
+    "back_uk": "FR визначають поведінку; NFR — якість або умови роботи.",
+    "criteria": [
+      "Behavior",
+      "Quality or operating conditions"
+    ],
+    "criteria_uk": [
+      "Поведінка",
+      "Якість або умови роботи"
+    ]
+  },
+  {
+    "id": "sd-001-what-002",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What does scope define?",
+    "front_uk": "Що визначає Scope?",
+    "back": "The agreed boundary of the design, including what is explicitly excluded.",
+    "back_uk": "Узгоджені межі дизайну, включно з явно виключеними функціями.",
+    "criteria": [
+      "Included features",
+      "Excluded features"
+    ],
+    "criteria_uk": [
+      "Включені функції",
+      "Виключені функції"
+    ]
+  },
+  {
+    "id": "sd-001-comparison-001",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How does expected traffic differ from required capacity?",
+    "front_uk": "Чим очікуваний трафік відрізняється від вимоги до Capacity?",
+    "back": "Traffic is estimated demand. Capacity is the demand the system must serve under specified quality targets.",
+    "back_uk": "Трафік — очікуване навантаження. Capacity — навантаження, яке система повинна обслуговувати із заданою якістю.",
+    "criteria": [
+      "Expected demand",
+      "Required capacity and quality target"
+    ],
+    "criteria_uk": [
+      "Очікуване навантаження",
+      "Необхідна пропускна здатність із цільовою якістю"
+    ]
+  },
+  {
+    "id": "sd-001-why-001",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why clarify requirements before choosing components?",
+    "front_uk": "Чому спочатку уточнюють вимоги, а потім компоненти?",
+    "back": "Requirements reveal the actual problem → compare viable designs → avoid components that add cost without solving it.",
+    "back_uk": "Вимоги визначають проблему → порівнюємо допустимі рішення → не додаємо компоненти без користі.",
+    "criteria": [
+      "Requirements drive choices",
+      "Unjustified complexity has a cost"
+    ],
+    "criteria_uk": [
+      "Вимоги визначають вибір",
+      "Необґрунтована складність коштує ресурсів"
+    ]
+  },
+  {
+    "id": "sd-001-how-001",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 1,
+    "front": "How do you make a latency requirement measurable?",
+    "front_uk": "Як зробити вимогу до Latency вимірюваною?",
+    "back": "Name the operation, percentile, threshold and relevant load or measurement boundary.",
+    "back_uk": "Вкажи операцію, перцентиль, поріг і відповідне навантаження або межі вимірювання.",
+    "criteria": [
+      "Operation",
+      "Percentile and threshold",
+      "Measurement conditions"
+    ],
+    "criteria_uk": [
+      "Операція",
+      "Перцентиль і поріг",
+      "Умови вимірювання"
+    ]
+  },
+  {
+    "id": "sd-001-what-003",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What does p95 latency of 300 ms mean?",
+    "front_uk": "Що означає p95 Latency 300 ms?",
+    "back": "Approximately 95% of measured requests finish within 300 ms; this is not a maximum.",
+    "back_uk": "Приблизно 95% виміряних запитів завершуються за 300 ms або швидше; це не максимум.",
+    "criteria": [
+      "95% at or below threshold",
+      "Not maximum latency"
+    ],
+    "criteria_uk": [
+      "95% не перевищують поріг",
+      "Не максимальна затримка"
+    ]
+  },
+  {
+    "id": "sd-001-comparison-002",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "Availability vs durability: what can fail independently?",
+    "front_uk": "Availability vs Durability: що може порушитися незалежно?",
+    "back": "Availability concerns successful service use; durability concerns preservation of committed data. An outage need not lose data.",
+    "back_uk": "Availability стосується можливості користування; Durability — збереження підтверджених даних. Простій не обов'язково спричиняє втрату.",
+    "criteria": [
+      "Service use",
+      "Data preservation",
+      "Outage without loss"
+    ],
+    "criteria_uk": [
+      "Доступність сервісу",
+      "Збереження даних",
+      "Простій без втрати"
+    ]
+  },
+  {
+    "id": "sd-001-when-001",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHEN",
+    "difficulty": 2,
+    "front": "When should you propose a numeric requirement yourself?",
+    "front_uk": "Коли варто самому запропонувати числову вимогу?",
+    "back": "When the stakeholder cannot provide it: state a justified assumption, ask for agreement and identify how to validate it.",
+    "back_uk": "Коли замовник не має даних: обґрунтуй припущення, узгодь його та визнач спосіб перевірки.",
+    "criteria": [
+      "Missing input",
+      "Explicit assumption and agreement",
+      "Validation"
+    ],
+    "criteria_uk": [
+      "Немає даних",
+      "Явне припущення й узгодження",
+      "Перевірка"
+    ]
+  },
+  {
+    "id": "sd-001-trade-off-001",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "TRADE-OFF",
+    "difficulty": 2,
+    "front": "Why not require 99.999% availability for every operation?",
+    "front_uk": "Чому не варто вимагати 99,999% Availability для кожної операції?",
+    "back": "Higher availability can demand redundancy and operational effort. Set targets based on business impact and cost.",
+    "back_uk": "Вища доступність може вимагати резервування та більше операційних ресурсів. Цілі визначаються бізнес-впливом і вартістю.",
+    "criteria": [
+      "Higher target can cost more",
+      "Business impact determines target"
+    ],
+    "criteria_uk": [
+      "Вища ціль може коштувати більше",
+      "Ціль залежить від бізнес-впливу"
+    ]
+  },
+  {
+    "id": "sd-001-scenario-001",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 3,
+    "front": "A library needs fast book search. What would you clarify before designing?",
+    "front_uk": "Бібліотеці потрібен швидкий пошук книг. Що уточнити до дизайну?",
+    "back": "Clarify search behavior, expected demand and a measurable latency target. Confirm assumptions and scope before selecting technology.",
+    "back_uk": "Уточни поведінку пошуку, очікуване навантаження та вимірювану затримку. Узгодь припущення й межі до вибору технологій.",
+    "criteria": [
+      "Search behavior",
+      "Workload",
+      "Measurable quality target",
+      "No premature technology choice"
+    ],
+    "criteria_uk": [
+      "Поведінка пошуку",
+      "Навантаження",
+      "Вимірювана ціль",
+      "Не обирати технології передчасно"
+    ]
+  },
+  {
+    "id": "sd-001-why-002",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why explicitly record out-of-scope features?",
+    "front_uk": "Чому варто явно записувати Out of scope?",
+    "back": "Excluded features change required flows and components. Recording them prevents hidden expansion and unnecessary work.",
+    "back_uk": "Виключені функції впливають на потоки й компоненти. Їх фіксація запобігає прихованому розширенню та зайвій роботі.",
+    "criteria": [
+      "Changes design scope",
+      "Prevents unnecessary complexity"
+    ],
+    "criteria_uk": [
+      "Вплив на межі дизайну",
+      "Запобігання зайвій складності"
+    ]
+  },
+  {
+    "id": "sd-001-scenario-002",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 3,
+    "front": "A photo service must handle 300 RPS with p95 ≤ 250 ms. Classify both numbers.",
+    "front_uk": "Фотосервіс має витримувати 300 RPS із p95 ≤ 250 ms. Класифікуй числа.",
+    "back": "300 RPS is required capacity; 250 ms is a latency target. Together they define a measurable performance requirement.",
+    "back_uk": "300 RPS — необхідна Capacity; 250 ms — ціль Latency. Разом це вимірювана вимога до продуктивності.",
+    "criteria": [
+      "Capacity requirement",
+      "Latency target",
+      "Targets apply together"
+    ],
+    "criteria_uk": [
+      "Вимога до Capacity",
+      "Ціль Latency",
+      "Цілі діють разом"
+    ]
+  },
+  {
+    "id": "sd-002-what-001",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What is a hard constraint?",
+    "front_uk": "Що таке Hard Constraint?",
+    "back": "A mandatory limit on acceptable designs; violating it requires changing the agreement.",
+    "back_uk": "Обов'язкова межа допустимих рішень; її порушення вимагає зміни домовленості.",
+    "criteria": [
+      "Mandatory limit",
+      "Requires agreement to change"
+    ],
+    "criteria_uk": [
+      "Обов'язкова межа",
+      "Зміна лише за домовленістю"
+    ]
+  },
+  {
+    "id": "sd-002-what-002",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What is a business invariant?",
+    "front_uk": "Що таке бізнес-інваріант?",
+    "back": "A rule that must hold in every valid business state, including after concurrent operations.",
+    "back_uk": "Правило, яке виконується в кожному допустимому бізнес-стані, зокрема після конкурентних операцій.",
+    "criteria": [
+      "Valid states",
+      "Concurrent operations"
+    ],
+    "criteria_uk": [
+      "Допустимі стани",
+      "Конкурентні операції"
+    ]
+  },
+  {
+    "id": "sd-002-comparison-001",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How does an assumption differ from a constraint?",
+    "front_uk": "Чим Assumption відрізняється від Constraint?",
+    "back": "An assumption is an unverified premise to validate; a constraint is an agreed limit that restricts the solution.",
+    "back_uk": "Assumption — непідтверджена передумова для перевірки; Constraint — погоджене обмеження рішення.",
+    "criteria": [
+      "Unverified premise",
+      "Agreed limit"
+    ],
+    "criteria_uk": [
+      "Непідтверджена передумова",
+      "Погоджене обмеження"
+    ]
+  },
+  {
+    "id": "sd-002-comparison-002",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "Can a workload estimate also be an assumption?",
+    "front_uk": "Чи може оцінка Workload бути Assumption?",
+    "back": "Yes. Workload describes demand; assumption describes how certain that estimate is. Label both.",
+    "back_uk": "Так. Workload описує навантаження, Assumption — непідтвердженість оцінки. Познач обидві характеристики.",
+    "criteria": [
+      "Demand category",
+      "Unverified estimate"
+    ],
+    "criteria_uk": [
+      "Категорія навантаження",
+      "Непідтверджена оцінка"
+    ]
+  },
+  {
+    "id": "sd-002-how-001",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How should an uncertain traffic estimate be validated?",
+    "front_uk": "Як перевірити непевну оцінку трафіку?",
+    "back": "Collect comparable usage data, measure the real traffic pattern and test the design against plausible peaks.",
+    "back_uk": "Збери зіставну статистику, виміряй реальний профіль трафіку й протестуй дизайн за можливих піків.",
+    "criteria": [
+      "Usage evidence",
+      "Load testing",
+      "Revisit design if estimate changes"
+    ],
+    "criteria_uk": [
+      "Дані використання",
+      "Тест навантаження",
+      "Перегляд дизайну за зміни оцінки"
+    ]
+  },
+  {
+    "id": "sd-002-why-001",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why can a check-then-write operation break an invariant?",
+    "front_uk": "Чому Check-then-write може порушити інваріант?",
+    "back": "Two requests may read the same old state → both pass the check → both write incompatible changes unless confirmation protects the rule.",
+    "back_uk": "Два запити читають той самий стан → обидва проходять перевірку → записують несумісні зміни, якщо підтвердження не захищене.",
+    "criteria": [
+      "Concurrent reads",
+      "Both checks pass",
+      "Protected confirmation needed"
+    ],
+    "criteria_uk": [
+      "Одночасні читання",
+      "Обидві перевірки успішні",
+      "Потрібне захищене підтвердження"
+    ]
+  },
+  {
+    "id": "sd-002-why-002",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why should invariants influence architecture choices?",
+    "front_uk": "Чому Invariants впливають на вибір архітектури?",
+    "back": "Rules constrain how state may change. Splitting the authoritative state can require extra coordination to preserve correctness.",
+    "back_uk": "Правила обмежують зміни стану. Розподіл авторитетного стану може вимагати додаткової координації для коректності.",
+    "criteria": [
+      "Rules constrain state changes",
+      "Data ownership and coordination matter"
+    ],
+    "criteria_uk": [
+      "Правила обмежують зміни",
+      "Власність даних і координація важливі"
+    ]
+  },
+  {
+    "id": "sd-002-when-001",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "WHEN",
+    "difficulty": 2,
+    "front": "When should an assumption trigger a design review?",
+    "front_uk": "Коли припущення має спричинити перегляд дизайну?",
+    "back": "When measured conditions contradict a premise on which an important architectural decision depends.",
+    "back_uk": "Коли виміряні умови суперечать передумові, від якої залежить важливе архітектурне рішення.",
+    "criteria": [
+      "Contradicting evidence",
+      "Decision depends on assumption"
+    ],
+    "criteria_uk": [
+      "Доказ протиріччя",
+      "Рішення залежить від припущення"
+    ]
+  },
+  {
+    "id": "sd-002-trade-off-001",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "TRADE-OFF",
+    "difficulty": 2,
+    "front": "If preserving an invariant conflicts with faster confirmation, what should you do?",
+    "front_uk": "Що робити, якщо захист інваріанта конфліктує зі швидким підтвердженням?",
+    "back": "Preserve the mandatory rule; delay or reject confirmation if necessary. Negotiate changes rather than silently break correctness.",
+    "back_uk": "Збережи обов'язкове правило; за потреби відклади або відхили підтвердження. Узгоджуй зміни, а не приховано порушуй коректність.",
+    "criteria": [
+      "Preserve invariant",
+      "Explicit latency or availability trade-off",
+      "Negotiate if necessary"
+    ],
+    "criteria_uk": [
+      "Збереження інваріанта",
+      "Явний компроміс затримки чи доступності",
+      "Узгодження за потреби"
+    ]
+  },
+  {
+    "id": "sd-002-trade-off-002",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "TRADE-OFF",
+    "difficulty": 2,
+    "front": "Why might one deployable application be preferable for a small team?",
+    "front_uk": "Чому один застосунок може бути кращим для малої команди?",
+    "back": "One deployment and fewer network boundaries reduce operational work. Independent scaling may be less flexible; revisit when evidence justifies it.",
+    "back_uk": "Одне розгортання та менше мережевих меж зменшують операційну роботу. Незалежне масштабування менш гнучке; переглянь вибір за наявності доказів.",
+    "criteria": [
+      "Lower operational work",
+      "Scaling trade-off",
+      "Evidence for evolution"
+    ],
+    "criteria_uk": [
+      "Менше операційної роботи",
+      "Компроміс масштабування",
+      "Докази для еволюції"
+    ]
+  },
+  {
+    "id": "sd-002-scenario-001",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 3,
+    "front": "Two employees request the same exclusive lab instrument at overlapping times. What must hold?",
+    "front_uk": "Двоє працівників запитують той самий лабораторний прилад на перетинні періоди. Що має виконуватися?",
+    "back": "At most one confirmed reservation for overlapping times. Protect the confirmation against concurrent requests; do not assume a prior read is enough.",
+    "back_uk": "Не більше одного підтвердженого бронювання на перетинні періоди. Захисти підтвердження від конкурентних запитів; одного попереднього читання недостатньо.",
+    "criteria": [
+      "Precise invariant",
+      "Concurrency risk",
+      "Confirmation must enforce rule"
+    ],
+    "criteria_uk": [
+      "Точний інваріант",
+      "Ризик конкурентності",
+      "Підтвердження забезпечує правило"
+    ]
+  },
+  {
+    "id": "sd-002-scenario-002",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 3,
+    "front": "A small museum launches in six weeks. Demand is unmeasured. What design argument is defensible?",
+    "front_uk": "Малий музей запускає систему за шість тижнів. Попит невідомий. Який аргумент дизайну обґрунтований?",
+    "back": "Prefer a simple candidate that meets confirmed rules and deadline; mark demand as an assumption, test it, and evolve if justified. Existing service infrastructure may change the choice.",
+    "back_uk": "Почни з простого кандидата, який виконує правила й термін; познач попит як припущення, перевір його та розвивай дизайн за доказами. Наявна інфраструктура може змінити вибір.",
+    "criteria": [
+      "Deadline constraint",
+      "Explicit uncertain demand",
+      "Justified simple choice or alternative",
+      "Validation and evolution"
+    ],
+    "criteria_uk": [
+      "Обмеження терміну",
+      "Явна невизначеність попиту",
+      "Обґрунтований простий вибір або альтернатива",
+      "Перевірка й еволюція"
+    ]
+  }
+]

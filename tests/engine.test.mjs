@@ -1,0 +1,6 @@
+import {test} from "node:test";import assert from "node:assert/strict";import {nextReview,selectQueue,parseFocus} from "../engine.mjs";
+const now=1700000000000,day=86400000;
+test("all seven intervals and cap",()=>{let r=null,t=now;for(const [i,d] of [1,3,7,14,30,60,120,120].entries()){r=nextReview(r,2,t);assert.equal(r.stage,Math.min(i+1,7));assert.equal(r.due,t+d*day);t=r.due;}});
+test("early success preserves schedule; partial retains stage; missed resets",()=>{const r=nextReview(null,2,now);assert.deepEqual(nextReview(r,2,now+100),r);assert.deepEqual(nextReview(r,1,now+100),{score:1,stage:1,due:now+100+day});assert.deepEqual(nextReview(r,0,now+100),{score:0,stage:0,due:now+100});});
+test("due orders reviewed before new, missed includes partial",()=>{const c=["a","b","c","d"].map(id=>({id}));const r={b:{due:now-1,score:0},c:{due:now+day,score:1},d:{due:now-2,score:2}};assert.deepEqual(selectQueue(c,r,"due",now),["d","b","a"]);assert.deepEqual(selectQueue(c,r,"missed",now),["b","c"]);assert.deepEqual(selectQueue(c,r,"all",now),["a","b","c","d"]);});
+test("focus accepts stable IDs only, deduplicates, handles invalid encoding",()=>{const ids=new Set(["a","b"]);assert.deepEqual(parseFocus("#focus=b,a,b,x",ids),["b","a"]);assert.deepEqual(parseFocus("#focus=%ZZ",ids),[]);assert.equal(parseFocus("#other",ids),null);});
