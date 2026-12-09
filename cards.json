@@ -764,5 +764,239 @@
       "Перевірити вимірювання й запас",
       "Перерозподіл або оптимізація за доказами"
     ]
+  },
+  {
+    "id": "sd-003-what-001",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What does High-Level Design describe?",
+    "front_uk": "Що описує High-Level Design?",
+    "back": "System boundaries, components, responsibilities, dependencies and major data flows.",
+    "back_uk": "Межі системи, компоненти, відповідальність, залежності та основні потоки даних.",
+    "criteria": [
+      "System boundaries",
+      "Responsibilities and flows"
+    ],
+    "criteria_uk": [
+      "Межі системи",
+      "Відповідальність і потоки"
+    ]
+  },
+  {
+    "id": "sd-003-what-002",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What does Low-Level Design describe?",
+    "front_uk": "Що описує Low-Level Design?",
+    "back": "The internals of a component: modules, classes, methods, contracts, algorithms and error handling.",
+    "back_uk": "Внутрішню реалізацію компонента: модулі, класи, методи, контракти, алгоритми й обробку помилок.",
+    "criteria": [
+      "Component internals",
+      "Implementation behavior"
+    ],
+    "criteria_uk": [
+      "Внутрішня структура",
+      "Поведінка реалізації"
+    ]
+  },
+  {
+    "id": "sd-003-comparison-001",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How does a logical component view differ from a deployment view?",
+    "front_uk": "Чим логічна схема компонентів відрізняється від Deployment View?",
+    "back": "Logical views show responsibilities and dependencies. Deployment views show running instances, hosts and failure boundaries.",
+    "back_uk": "Логічна схема показує відповідальність і залежності. Deployment View — екземпляри, вузли та межі відмов.",
+    "criteria": [
+      "Logical responsibilities",
+      "Runtime placement and instances"
+    ],
+    "criteria_uk": [
+      "Логічна відповідальність",
+      "Розміщення та екземпляри"
+    ]
+  },
+  {
+    "id": "sd-003-why-001",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why label arrows in architecture diagrams?",
+    "front_uk": "Чому слід підписувати стрілки на архітектурних діаграмах?",
+    "back": "Unlabeled arrows hide whether a relationship is a request, data flow or dependency. Labels clarify direction and semantics.",
+    "back_uk": "Непідписані стрілки приховують, чи це запит, потік даних або залежність. Підписи уточнюють напрям і зміст.",
+    "criteria": [
+      "Direction",
+      "Meaning of relationship"
+    ],
+    "criteria_uk": [
+      "Напрям",
+      "Зміст зв'язку"
+    ]
+  },
+  {
+    "id": "sd-003-how-001",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How do you derive an initial HLD from requirements?",
+    "front_uk": "Як отримати початковий HLD із вимог?",
+    "back": "Identify actors, boundaries and use cases; assign responsibilities to minimal components; trace the main read/write flows and validate against requirements.",
+    "back_uk": "Визнач actors, межі й use cases; розподіли відповідальність між мінімально необхідними компонентами; простеж read/write flows і звір із вимогами.",
+    "criteria": [
+      "Actors and boundaries",
+      "Minimal responsibilities",
+      "Flow and validation"
+    ],
+    "criteria_uk": [
+      "Actors і межі",
+      "Мінімальна відповідальність",
+      "Потік і перевірка"
+    ]
+  },
+  {
+    "id": "sd-003-when-001",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHEN",
+    "difficulty": 2,
+    "front": "When is a sequence diagram more useful than a component diagram?",
+    "front_uk": "Коли Sequence Diagram корисніша за Component Diagram?",
+    "back": "When the order of interactions, responses and alternative paths matters. A component diagram emphasizes structure and dependencies.",
+    "back_uk": "Коли важливі порядок взаємодій, відповіді та альтернативні шляхи. Component Diagram акцентує структуру й залежності.",
+    "criteria": [
+      "Order and alternatives",
+      "Structure distinction"
+    ],
+    "criteria_uk": [
+      "Порядок і альтернативи",
+      "Відмінність від структури"
+    ]
+  },
+  {
+    "id": "sd-003-why-002",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why does each module not need its own service?",
+    "front_uk": "Чому кожному модулю не потрібен окремий сервіс?",
+    "back": "Logical separation can exist within a single deployable application. Separate services need a reason such as independent scaling or releases and add network and operational costs.",
+    "back_uk": "Логічний поділ можливий усередині одного застосунку. Окремі сервіси потребують причини, наприклад незалежного масштабування чи релізів, і додають мережеві та операційні витрати.",
+    "criteria": [
+      "Logical versus deployment boundary",
+      "Reason and cost"
+    ],
+    "criteria_uk": [
+      "Логічні межі та deployment",
+      "Причина й вартість"
+    ]
+  },
+  {
+    "id": "sd-003-trade-off-001",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "TRADE-OFF",
+    "difficulty": 2,
+    "front": "What is the trade-off in choosing diagram detail?",
+    "front_uk": "Який компроміс виникає при виборі деталізації діаграми?",
+    "back": "Too little detail hides bottlenecks and assumptions; too much obscures the main structure. Use separate views and deepen only where relevant.",
+    "back_uk": "Замала деталізація приховує вузькі місця та припущення; надмірна — основну структуру. Використовуй окремі views і деталізуй за потреби.",
+    "criteria": [
+      "Too little",
+      "Too much",
+      "Separate views"
+    ],
+    "criteria_uk": [
+      "Замала деталізація",
+      "Надмірна деталізація",
+      "Окремі views"
+    ]
+  },
+  {
+    "id": "sd-003-scenario-001",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 3,
+    "front": "A school portal reads a student's grades. What must its read flow show?",
+    "front_uk": "Шкільний портал читає оцінки учня. Що має показати Read Flow?",
+    "back": "Client request, application identity/access checks, authorized retrieval from the authoritative store, response or controlled denial.",
+    "back_uk": "Запит клієнта, перевірки identity та доступу в application, дозволене читання з авторитетного сховища, відповідь або контрольована відмова.",
+    "criteria": [
+      "Request and access",
+      "Authoritative source",
+      "Success or denial"
+    ],
+    "criteria_uk": [
+      "Запит і доступ",
+      "Джерело істини",
+      "Успіх або відмова"
+    ]
+  },
+  {
+    "id": "sd-003-scenario-002",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 3,
+    "front": "A repair request is saved by an application. When should it acknowledge success?",
+    "front_uk": "Застосунок зберігає заявку на ремонт. Коли підтверджувати успіх?",
+    "back": "After input and authorization checks and successful persistence under the agreed durability contract. A failed write must not be reported as saved.",
+    "back_uk": "Після перевірок даних і доступу та успішного збереження відповідно до узгодженого durability contract. Не підтверджуй невдалий запис як збережений.",
+    "criteria": [
+      "Validation and authorization",
+      "Persistence before acknowledgment"
+    ],
+    "criteria_uk": [
+      "Перевірки та авторизація",
+      "Збереження перед підтвердженням"
+    ]
+  },
+  {
+    "id": "sd-003-comparison-002",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "What is the difference between a class and a running application instance?",
+    "front_uk": "Чим клас відрізняється від запущеного екземпляра застосунку?",
+    "back": "A class is an implementation construct. An application instance is a running deployment unit that can contain many classes and modules.",
+    "back_uk": "Клас — конструкція реалізації. Екземпляр застосунку — запущена одиниця розгортання, що може містити багато класів і модулів.",
+    "criteria": [
+      "Implementation construct",
+      "Runtime deployment unit"
+    ],
+    "criteria_uk": [
+      "Конструкція реалізації",
+      "Запущена одиниця розгортання"
+    ]
+  },
+  {
+    "id": "sd-003-how-002",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How do you deepen one component into LLD?",
+    "front_uk": "Як деталізувати один компонент до LLD?",
+    "back": "Specify internal modules and their contracts, dependencies, method behavior and failure handling; preserve the HLD responsibility.",
+    "back_uk": "Визнач внутрішні модулі та їхні контракти, залежності, поведінку методів і обробку помилок; збережи відповідальність HLD.",
+    "criteria": [
+      "Internal contracts and dependencies",
+      "Behavior and failures"
+    ],
+    "criteria_uk": [
+      "Внутрішні контракти й залежності",
+      "Поведінка та помилки"
+    ]
   }
 ]
