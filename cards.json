@@ -998,5 +998,26 @@
       "Внутрішні контракти й залежності",
       "Поведінка та помилки"
     ]
+  },
+  {
+    "id": "sd-003-scenario-003",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 2,
+    "front": "A diagram contains a NotificationService. Can its name alone tell you whether it belongs to HLD or LLD?",
+    "front_uk": "На діаграмі є NotificationService. Чи достатньо його назви, щоб визначити HLD або LLD?",
+    "back": "No. It may be a system-level component or separately deployable service in HLD, or an internal class in LLD. Determine the responsibility, system boundary, interaction semantics and level of detail; a deployment view shows its runtime instances if relevant.",
+    "back_uk": "Ні. Це може бути компонент системи або окремо розгортуваний сервіс у HLD чи внутрішній клас у LLD. Визнач відповідальність, межі, зміст взаємодій і деталізацію; Deployment View за потреби показує запущені екземпляри.",
+    "criteria": [
+      "Name is insufficient",
+      "System component versus internal class",
+      "Deployment instances are a separate view"
+    ],
+    "criteria_uk": [
+      "Назви недостатньо",
+      "Компонент системи або внутрішній клас",
+      "Запущені екземпляри — окреме представлення"
+    ]
   }
 ]
