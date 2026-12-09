@@ -701,5 +701,68 @@
       "Одна одиниця розгортання",
       "Незалежні сервіси відрізняються"
     ]
+  },
+  {
+    "id": "sd-001-comparison-006",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How does a latency budget differ from a measured latency?",
+    "front_uk": "Чим Latency Budget відрізняється від виміряної затримки?",
+    "back": "A budget allocates planned time to stages of a request; measurements describe actual observed performance. A budget is a hypothesis, not a guarantee.",
+    "back_uk": "Бюджет розподіляє запланований час між етапами запиту; вимірювання описують фактичну продуктивність. Бюджет — гіпотеза, а не гарантія.",
+    "criteria": [
+      "Planned allocation",
+      "Observed performance",
+      "Validation required"
+    ],
+    "criteria_uk": [
+      "Плановий розподіл",
+      "Фактична продуктивність",
+      "Потрібна перевірка"
+    ]
+  },
+  {
+    "id": "sd-001-how-004",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How can you estimate component latency before the system exists?",
+    "front_uk": "Як оцінити затримку компонентів, якщо системи ще немає?",
+    "back": "Use comparable system metrics, network measurements and representative prototypes or benchmarks. State assumptions, leave headroom and validate under expected workload.",
+    "back_uk": "Використовуй метрики зіставних систем, мережеві вимірювання та репрезентативні прототипи або бенчмарки. Познач припущення, залиш запас і перевір за очікуваного навантаження.",
+    "criteria": [
+      "Comparable evidence or prototype",
+      "Explicit assumptions and headroom",
+      "Representative validation"
+    ],
+    "criteria_uk": [
+      "Зіставні дані або прототип",
+      "Явні припущення й запас",
+      "Репрезентативна перевірка"
+    ]
+  },
+  {
+    "id": "sd-001-scenario-004",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 3,
+    "front": "A request stage exceeds its planned budget, but measured end-to-end latency still meets the target. Must you redesign?",
+    "front_uk": "Етап запиту перевищує плановий бюджет, але наскрізна Latency відповідає цілі. Чи обов'язково змінювати архітектуру?",
+    "back": "No. Check the end-to-end distribution under realistic load, component-specific commitments and remaining headroom. Reallocate internal budgets if justified; optimize if the actual target or another requirement is at risk.",
+    "back_uk": "Ні. Перевір наскрізний розподіл за реалістичного навантаження, окремі зобов'язання компонентів і запас. За потреби перерозподіли внутрішні бюджети; оптимізуй, якщо реальна ціль або інша вимога під загрозою.",
+    "criteria": [
+      "Internal budget is not the final SLO",
+      "Check real measurements and headroom",
+      "Reallocate or optimize based on evidence"
+    ],
+    "criteria_uk": [
+      "Внутрішній бюджет не є кінцевим SLO",
+      "Перевірити вимірювання й запас",
+      "Перерозподіл або оптимізація за доказами"
+    ]
   }
 ]
