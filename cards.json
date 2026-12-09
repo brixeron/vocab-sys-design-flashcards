@@ -480,5 +480,226 @@
       "Обґрунтований простий вибір або альтернатива",
       "Перевірка й еволюція"
     ]
+  },
+  {
+    "id": "sd-001-comparison-003",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "Does a regional scope always imply a geographic NFR?",
+    "front_uk": "Чи завжди географічний Scope означає географічну NFR?",
+    "back": "No. Scope identifies where the product serves users. A geographic NFR constrains placement, residency or latency; classify by meaning.",
+    "back_uk": "Ні. Scope визначає територію обслуговування. Географічна NFR обмежує розміщення, резидентність даних або затримку; класифікуй за змістом.",
+    "criteria": [
+      "Product boundary",
+      "Operating constraint"
+    ],
+    "criteria_uk": [
+      "Межі продукту",
+      "Обмеження роботи"
+    ]
+  },
+  {
+    "id": "sd-001-how-002",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How much time-based downtime does 99.9% allow in 30 days?",
+    "front_uk": "Який простій за часом допускає 99,9% доступності за 30 днів?",
+    "back": "30 × 24 × 60 × 0.001 = 43.2 minutes. Agree on the measurement window and what counts as downtime.",
+    "back_uk": "30 × 24 × 60 × 0,001 = 43,2 хвилини. Узгодь вікно вимірювання й визначення недоступності.",
+    "criteria": [
+      "Formula",
+      "43.2 minutes",
+      "Time-based definition"
+    ],
+    "criteria_uk": [
+      "Формула",
+      "43,2 хвилини",
+      "Вимірювання за часом"
+    ]
+  },
+  {
+    "id": "sd-001-comparison-004",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "Can a lower percentile with a tighter latency threshold be ranked automatically?",
+    "front_uk": "Чи можна однозначно порівняти нижчий перцентиль із жорсткішим порогом Latency?",
+    "back": "No. p90 ≤ 80 ms and p95 ≤ 200 ms constrain different points of a latency distribution; neither alone implies the other.",
+    "back_uk": "Ні. p90 ≤ 80 ms і p95 ≤ 200 ms обмежують різні точки розподілу затримок; жодна вимога сама по собі не гарантує іншу.",
+    "criteria": [
+      "Different percentile",
+      "Different threshold",
+      "Neither implies the other"
+    ],
+    "criteria_uk": [
+      "Різні перцентилі",
+      "Різні пороги",
+      "Жодна не гарантує іншу"
+    ]
+  },
+  {
+    "id": "sd-001-why-003",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why does an availability target not uniquely determine architecture?",
+    "front_uk": "Чому ціль Availability не визначає архітектуру однозначно?",
+    "back": "The target limits total unavailability; failure frequency, recovery time, dependencies and cost determine which design can meet it.",
+    "back_uk": "Ціль обмежує сумарну недоступність; частота збоїв, час відновлення, залежності та вартість визначають, який дизайн її задовольнить.",
+    "criteria": [
+      "Budget",
+      "Failure and recovery evidence",
+      "Dependencies and cost"
+    ],
+    "criteria_uk": [
+      "Бюджет простою",
+      "Дані про збої й відновлення",
+      "Залежності та вартість"
+    ]
+  },
+  {
+    "id": "sd-001-how-003",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How do you turn a latency target into a design decision?",
+    "front_uk": "Як перетворити ціль Latency на архітектурне рішення?",
+    "back": "Trace the end-to-end request, allocate a planning budget, measure realistic workload and optimize the bottleneck; re-test the whole path.",
+    "back_uk": "Визнач наскрізний шлях запиту, розподіли плановий бюджет, виміряй реалістичне навантаження й оптимізуй вузьке місце; повторно перевір весь шлях.",
+    "criteria": [
+      "End-to-end path",
+      "Budget and measurement",
+      "Bottleneck and retest"
+    ],
+    "criteria_uk": [
+      "Наскрізний шлях",
+      "Бюджет і вимірювання",
+      "Вузьке місце й повторний тест"
+    ]
+  },
+  {
+    "id": "sd-001-why-004",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why is the sum of component p95 latencies not generally the request p95?",
+    "front_uk": "Чому сума p95 затримок компонентів не завжди дорівнює p95 запиту?",
+    "back": "Percentiles are distribution statistics; slow events across components may occur in different requests. Measure the end-to-end distribution.",
+    "back_uk": "Перцентилі — статистики розподілу; повільні операції компонентів можуть припадати на різні запити. Вимірюй наскрізний розподіл.",
+    "criteria": [
+      "Percentiles are not additive",
+      "Measure end to end"
+    ],
+    "criteria_uk": [
+      "Перцентилі не додаються",
+      "Наскрізне вимірювання"
+    ]
+  },
+  {
+    "id": "sd-001-scenario-003",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 3,
+    "front": "A 30-day time-based 99.9% target has a possible 50-minute service outage. What should you investigate?",
+    "front_uk": "Для 99,9% доступності за 30 днів можливий 50-хвилинний простій. Що дослідити?",
+    "back": "One such outage exceeds the budget. Examine likelihood, recovery improvements and redundancy, including shared dependencies; validate the full service.",
+    "back_uk": "Один такий простій перевищує бюджет. Досліди ймовірність, прискорення відновлення та резервування, зокрема спільні залежності; перевір весь сервіс.",
+    "criteria": [
+      "Compare outage with budget",
+      "Recovery or redundancy",
+      "Whole-service verification"
+    ],
+    "criteria_uk": [
+      "Порівняння простою з бюджетом",
+      "Відновлення або резервування",
+      "Перевірка всього сервісу"
+    ]
+  },
+  {
+    "id": "sd-001-trade-off-002",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "TRADE-OFF",
+    "difficulty": 2,
+    "front": "Why can a tighter latency target coexist with a looser availability target?",
+    "front_uk": "Чому жорсткіша Latency може поєднуватися з м'якшою Availability?",
+    "back": "They constrain different qualities. Optimize the critical request path for latency and independently choose sufficient failure recovery; do not assume one implies the other.",
+    "back_uk": "Це різні якості. Оптимізуй критичний шлях запиту для Latency та окремо забезпеч достатнє відновлення після збоїв; одна ціль не визначає іншу.",
+    "criteria": [
+      "Separate qualities",
+      "Separate design checks"
+    ],
+    "criteria_uk": [
+      "Окремі характеристики",
+      "Окремі перевірки дизайну"
+    ]
+  },
+  {
+    "id": "sd-001-why-005",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why can 150 RPS alone not tell you how many servers you need?",
+    "front_uk": "Чому самі 150 RPS не визначають кількість серверів?",
+    "back": "Cost per request, data size, query mix, hardware and measured throughput at the target latency determine capacity; allow headroom.",
+    "back_uk": "Вартість запиту, обсяг даних, типи запитів, обладнання й виміряна пропускна здатність за цільової затримки визначають Capacity; потрібен запас.",
+    "criteria": [
+      "Cost of request",
+      "Benchmark at target latency",
+      "Headroom"
+    ],
+    "criteria_uk": [
+      "Вартість запиту",
+      "Тест за цільової затримки",
+      "Запас"
+    ]
+  },
+  {
+    "id": "sd-001-when-002",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "WHEN",
+    "difficulty": 2,
+    "front": "When should you introduce a separate search index?",
+    "front_uk": "Коли варто вводити окремий пошуковий індекс?",
+    "back": "When actual query behavior, corpus size or measured latency requires capabilities the simpler data store cannot provide adequately. Evaluate index synchronization and access control.",
+    "back_uk": "Коли поведінка пошуку, розмір корпусу або виміряна затримка потребують можливостей, яких просте сховище не забезпечує. Оціни синхронізацію індексу та контроль доступу.",
+    "criteria": [
+      "Evidence of need",
+      "Synchronization and authorization"
+    ],
+    "criteria_uk": [
+      "Доказ необхідності",
+      "Синхронізація та авторизація"
+    ]
+  },
+  {
+    "id": "sd-001-comparison-005",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "Why does running two instances of a monolith not make it microservices?",
+    "front_uk": "Чому два екземпляри моноліту не роблять його мікросервісами?",
+    "back": "They replicate the same deployment unit. Microservices split functionality into independently deployable services. Replication improves capacity or resilience without that split.",
+    "back_uk": "Це репліки однієї одиниці розгортання. Мікросервіси розділяють функціональність на незалежно розгортувані сервіси. Реплікація може покращити Capacity чи стійкість без такого поділу.",
+    "criteria": [
+      "Same deployment unit",
+      "Independent services differ"
+    ],
+    "criteria_uk": [
+      "Одна одиниця розгортання",
+      "Незалежні сервіси відрізняються"
+    ]
   }
 ]
