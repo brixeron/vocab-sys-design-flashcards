@@ -323,8 +323,8 @@
     "difficulty": 2,
     "front": "How should an uncertain traffic estimate be validated?",
     "front_uk": "Як перевірити непевну оцінку трафіку?",
-    "back": "Collect comparable usage data, measure the real traffic pattern and test the design against plausible peaks.",
-    "back_uk": "Збери зіставну статистику, виміряй реальний профіль трафіку й протестуй дизайн за можливих піків.",
+    "back": "Collect comparable usage data, measure the real traffic pattern and test the design against plausible peaks. Revisit the design if the estimate changes materially.",
+    "back_uk": "Збери зіставну статистику, виміряй реальний профіль трафіку й протестуй дизайн за можливих піків. Переглянь дизайн, якщо оцінка суттєво зміниться.",
     "criteria": [
       "Usage evidence",
       "Load testing",
