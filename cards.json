@@ -1059,5 +1059,26 @@
       "Перевірена особа",
       "Примусове застосування правил доступу"
     ]
+  },
+  {
+    "id": "sd-002-comparison-003",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "Can an access-control requirement also be an invariant?",
+    "front_uk": "Чи може вимога контролю доступу водночас бути інваріантом?",
+    "back": "Yes. Security describes the protection goal; an invariant expresses a rule that must hold in every allowed state or operation. For example, a confidential payroll record must never be disclosed to an unauthorized actor. The categories describe different aspects of the same requirement.",
+    "back_uk": "Так. Security описує мету захисту; інваріант формулює правило, яке має виконуватися в кожному допустимому стані чи операції. Наприклад, конфіденційний запис зарплати не можна розкривати особі без відповідного дозволу. Категорії описують різні аспекти однієї вимоги.",
+    "criteria": [
+      "Categories can overlap",
+      "Protection goal versus always-enforced rule",
+      "Concrete access-control example"
+    ],
+    "criteria_uk": [
+      "Категорії можуть перетинатися",
+      "Мета захисту та обов'язкове правило",
+      "Конкретний приклад контролю доступу"
+    ]
   }
 ]
