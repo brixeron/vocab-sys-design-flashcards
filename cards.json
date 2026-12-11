@@ -1341,5 +1341,26 @@
       "Можуть відрізнятися",
       "Окремі поля за потреби"
     ]
+  },
+  {
+    "id": "sd-003-comparison-003",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "Can a deployment diagram also be part of a high-level design?",
+    "front_uk": "Чи може Deployment View бути частиною High-Level Design?",
+    "back": "Yes. High-level describes abstraction; deployment describes the viewpoint of running instances, infrastructure and placement. A high-level design may include a deployment view alongside a logical component view. Classify by what the diagram communicates, not merely its simplicity.",
+    "back_uk": "Так. High-level описує рівень абстракції, а deployment — погляд на запущені екземпляри, інфраструктуру та розміщення. HLD може включати Deployment View поряд із логічною схемою компонентів. Класифікуй за змістом діаграми, а не лише за її простотою.",
+    "criteria": [
+      "Abstraction level versus viewpoint",
+      "Deployment can be high-level",
+      "Meaning and purpose of the diagram"
+    ],
+    "criteria_uk": [
+      "Рівень абстракції та точка зору",
+      "Deployment може бути високорівневим",
+      "Зміст і призначення діаграми"
+    ]
   }
 ]
