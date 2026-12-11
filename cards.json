@@ -1019,5 +1019,24 @@
       "Компонент системи або внутрішній клас",
       "Запущені екземпляри — окреме представлення"
     ]
+  },
+  {
+    "id": "sd-003-why-003",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 1,
+    "front": "Why does an application need persistent storage for records that must survive a process restart?",
+    "front_uk": "Чому застосунку потрібне постійне сховище для записів, які мають переживати перезапуск процесу?",
+    "back": "Ordinary process memory is lost when the process terminates. Save records to a persistent store such as a database or durable file, and acknowledge successful storage according to the agreed requirements.",
+    "back_uk": "Звичайна оперативна пам'ять процесу втрачається після його завершення. Зберігай записи у постійному сховищі, наприклад базі даних або стійкому файловому сховищі, та підтверджуй успішне збереження відповідно до вимог.",
+    "criteria": [
+      "Volatile process memory",
+      "Persistent storage"
+    ],
+    "criteria_uk": [
+      "Тимчасова пам'ять процесу",
+      "Постійне сховище"
+    ]
   }
 ]
