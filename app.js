@@ -2,7 +2,7 @@ import {nextReview,selectQueue,parseFocus,parsePriority} from "./engine.mjs";
 const $=id=>document.getElementById(id);
 const KEY="vocab-sys-design-flashcards:v1";
 const TYPES=["WHAT","HOW","WHY","WHEN","COMPARISON","TRADE-OFF","SCENARIO"];
-const TITLES={"sd-001":"SD-001 · Requirements & scope","sd-002":"SD-002 · Constraints, invariants, assumptions","sd-003":"SD-003 · HLD, LLD & diagrams","sd-004":"SD-004 · API contracts & data modeling"};
+const TITLES={"sd-001":"SD-001 · Requirements & scope","sd-002":"SD-002 · Constraints, invariants, assumptions","sd-003":"SD-003 · HLD, LLD & diagrams","sd-004":"SD-004 · API contracts & data modeling","sd-005":"SD-005 · Evolutionary design & architecture decisions"};
 const initial={reviews:{},theme:"",topic:"all",type:"all",level:"all",language:"both",mode:"due",focus:null,priorityIds:null};
 let state={...initial},cards=[],byId=new Map(),queue=[],index=0,rated=new Set(),revealed=false,storageOK=true;
 function notice(message){$("notice").textContent=message;$("notice").hidden=false;}

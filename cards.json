@@ -1362,5 +1362,186 @@
       "Deployment може бути високорівневим",
       "Зміст і призначення діаграми"
     ]
+  },
+  {
+    "id": "sd-005-what-001",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What is evolutionary architecture design?",
+    "front_uk": "Що таке Evolutionary Design?",
+    "back": "Start with a design that meets requirements and evolve it when new requirements, validated assumptions or measured problems justify a change.",
+    "back_uk": "Почни з дизайну, що виконує вимоги, і змінюй його, коли нові вимоги, перевірені припущення чи виміряні проблеми обґрунтовують зміни.",
+    "criteria": [
+      "Sufficient initial design",
+      "Evidence-driven evolution"
+    ],
+    "criteria_uk": [
+      "Достатній початковий дизайн",
+      "Еволюція за доказами"
+    ]
+  },
+  {
+    "id": "sd-005-what-002",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What makes a modular monolith modular?",
+    "front_uk": "Що робить моноліт модульним?",
+    "back": "Explicit internal responsibility boundaries and contracts between modules, while the application remains one deployment unit.",
+    "back_uk": "Явні внутрішні межі відповідальності та контракти між модулями, але застосунок залишається однією одиницею розгортання.",
+    "criteria": [
+      "Internal boundaries",
+      "One deployment unit"
+    ],
+    "criteria_uk": [
+      "Внутрішні межі",
+      "Одна одиниця розгортання"
+    ]
+  },
+  {
+    "id": "sd-005-comparison-001",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 1,
+    "front": "How do a modular monolith and microservices differ in deployment?",
+    "front_uk": "Чим модульний моноліт і мікросервіси відрізняються за розгортанням?",
+    "back": "Modules of a modular monolith deploy together. Microservices have independent deployment boundaries. Internal modules or replicas alone do not imply microservices.",
+    "back_uk": "Модулі модульного моноліту розгортаються разом. Мікросервіси мають незалежні межі розгортання. Самі внутрішні модулі або репліки не означають мікросервіси.",
+    "criteria": [
+      "Joint versus independent deployment",
+      "Modules/replicas are not services by themselves"
+    ],
+    "criteria_uk": [
+      "Спільне та незалежне розгортання",
+      "Модулі чи репліки самі по собі не є сервісами"
+    ]
+  },
+  {
+    "id": "sd-005-why-001",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why maintain explicit module boundaries in a monolith?",
+    "front_uk": "Навіщо підтримувати явні межі модулів у моноліті?",
+    "back": "They clarify responsibilities and dependencies, making local changes and testing easier. They can support later extraction, but data coupling and dependencies still matter.",
+    "back_uk": "Вони уточнюють відповідальності та залежності, полегшуючи локальні зміни й тестування. Можуть допомогти майбутньому виділенню сервісу, але зв'язність даних і залежності залишаються важливими.",
+    "criteria": [
+      "Clear responsibilities",
+      "Local changes/testing",
+      "Extraction is not guaranteed"
+    ],
+    "criteria_uk": [
+      "Чіткі відповідальності",
+      "Локальні зміни й тести",
+      "Виділення сервісу не гарантоване"
+    ]
+  },
+  {
+    "id": "sd-005-when-001",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "WHEN",
+    "difficulty": 2,
+    "front": "When is it worth considering a separate service?",
+    "front_uk": "Коли варто розглядати виділення окремого сервісу?",
+    "back": "When a concrete need for independent scaling, releases or failure isolation justifies the cost of network boundaries, operations and coordination. Validate that the change addresses the actual problem.",
+    "back_uk": "Коли конкретна потреба в незалежному масштабуванні, релізах чи ізоляції збоїв виправдовує витрати на мережеві межі, супровід і координацію. Перевір, що зміна вирішує реальну проблему.",
+    "criteria": [
+      "Concrete benefit",
+      "Additional costs",
+      "Validation"
+    ],
+    "criteria_uk": [
+      "Конкретна користь",
+      "Додаткові витрати",
+      "Перевірка"
+    ]
+  },
+  {
+    "id": "sd-005-trade-off-001",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "TRADE-OFF",
+    "difficulty": 2,
+    "front": "What trade-off arises between shared and independent deployment?",
+    "front_uk": "Який компроміс між спільним та незалежним розгортанням?",
+    "back": "Shared deployment reduces release and operational complexity but ties module releases together. Independent deployments provide flexibility but introduce network and coordination costs.",
+    "back_uk": "Спільне розгортання зменшує складність релізів і супроводу, але пов'язує релізи модулів. Незалежне розгортання дає гнучкість, але додає мережеві витрати й координацію.",
+    "criteria": [
+      "Shared deployment benefits and limits",
+      "Independent deployment benefits and costs"
+    ],
+    "criteria_uk": [
+      "Переваги й обмеження спільного розгортання",
+      "Переваги й витрати незалежного розгортання"
+    ]
+  },
+  {
+    "id": "sd-005-what-003",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What is an Architecture Decision Record (ADR)?",
+    "front_uk": "Що таке Architecture Decision Record (ADR)?",
+    "back": "A short record of the decision context, considered alternatives, selected option, rationale, consequences and conditions for revisiting it.",
+    "back_uk": "Короткий запис контексту рішення, розглянутих альтернатив, обраного варіанта, обґрунтування, наслідків і умов перегляду.",
+    "criteria": [
+      "Context and alternatives",
+      "Decision and rationale",
+      "Consequences and revisit conditions"
+    ],
+    "criteria_uk": [
+      "Контекст і альтернативи",
+      "Рішення й причина",
+      "Наслідки й умови перегляду"
+    ]
+  },
+  {
+    "id": "sd-005-scenario-001",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 2,
+    "front": "A small appointment application meets its requirements. A proposal suggests splitting reminders into a separate service. What evidence should guide the decision?",
+    "front_uk": "Невеликий застосунок запису на прийом виконує вимоги. Пропонують виділити нагадування в окремий сервіс. Які докази мають визначати рішення?",
+    "back": "Identify the concrete unmet need or anticipated requirement, compare keeping a module versus independent deployment, and assess the benefit against operational costs. If there is no justified need, retain the simpler design.",
+    "back_uk": "Визнач конкретну невиконану потребу чи обґрунтовану майбутню вимогу, порівняй внутрішній модуль і незалежне розгортання, зістав користь із витратами супроводу. Без обґрунтованої потреби збережи простіший дизайн.",
+    "criteria": [
+      "Evidence of need",
+      "Compare alternatives",
+      "Benefit versus complexity"
+    ],
+    "criteria_uk": [
+      "Доказ потреби",
+      "Порівняння альтернатив",
+      "Користь проти складності"
+    ]
+  },
+  {
+    "id": "sd-005-how-001",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How should a team respond when one operation becomes slow?",
+    "front_uk": "Як команда має діяти, якщо одна операція стала повільною?",
+    "back": "Measure the request path, locate the bottleneck, compare targeted fixes and broader architecture changes, then verify the requirements again. Extracting a service does not automatically remove a storage bottleneck.",
+    "back_uk": "Виміряй шлях запиту, знайди вузьке місце, порівняй локальні виправлення та ширші архітектурні зміни, потім повторно перевір вимоги. Виділення сервісу не усуває автоматично вузьке місце сховища.",
+    "criteria": [
+      "Measure and locate bottleneck",
+      "Compare changes",
+      "Verify outcome"
+    ],
+    "criteria_uk": [
+      "Вимірювання та вузьке місце",
+      "Порівняння змін",
+      "Перевірка результату"
+    ]
   }
 ]
