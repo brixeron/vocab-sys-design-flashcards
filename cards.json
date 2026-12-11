@@ -1038,5 +1038,26 @@
       "Тимчасова пам'ять процесу",
       "Постійне сховище"
     ]
+  },
+  {
+    "id": "sd-003-why-004",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why should a personal-record lookup use the authenticated caller's identity rather than trust a caller-supplied owner ID?",
+    "front_uk": "Чому пошук персональних записів має спиратися на автентифіковану особу, а не довіряти ідентифікатору власника від клієнта?",
+    "back": "A caller can modify request parameters. The backend derives the caller's identity from verified authentication and applies the ownership or access policy before returning records. A SQL filter alone does not establish identity.",
+    "back_uk": "Клієнт може змінити параметри запиту. Backend визначає особу з перевіреної автентифікації та застосовує правило власності або доступу перед поверненням записів. Сам SQL-фільтр не встановлює особу.",
+    "criteria": [
+      "Client parameters are untrusted",
+      "Verified caller identity",
+      "Enforced access policy"
+    ],
+    "criteria_uk": [
+      "Параметрам клієнта не довіряємо",
+      "Перевірена особа",
+      "Примусове застосування правил доступу"
+    ]
   }
 ]
