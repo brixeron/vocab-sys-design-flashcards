@@ -1278,5 +1278,68 @@
       "Ціль операції",
       "Компроміс читання/запису й підтримки"
     ]
+  },
+  {
+    "id": "sd-004-comparison-003",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How does an API endpoint differ from a storage access pattern?",
+    "front_uk": "Чим API endpoint відрізняється від Access Pattern сховища?",
+    "back": "An endpoint defines a client-facing operation. An access pattern describes the records the backend needs to read or write, including filters, keys and ordering. One endpoint can involve several storage operations.",
+    "back_uk": "Endpoint визначає зовнішню операцію клієнта. Access Pattern описує записи, які Backend має прочитати або записати, включно з фільтрами, ключами й порядком. Один endpoint може потребувати кількох операцій зі сховищем.",
+    "criteria": [
+      "Client-facing operation",
+      "Storage data requirements",
+      "Not necessarily one-to-one"
+    ],
+    "criteria_uk": [
+      "Зовнішня операція",
+      "Потреби доступу до даних",
+      "Не обов'язково один до одного"
+    ]
+  },
+  {
+    "id": "sd-004-trade-off-001",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "TRADE-OFF",
+    "difficulty": 2,
+    "front": "What storage types are suitable for an exact monetary amount?",
+    "front_uk": "Які типи даних підходять для точного зберігання грошової суми?",
+    "back": "Use an exact decimal with appropriate precision and scale, or integer minor units with an agreed scale. Specify currency and rounding rules. Binary floating-point can introduce rounding errors.",
+    "back_uk": "Використовуй точний десятковий тип з відповідними precision і scale або цілі мінімальні грошові одиниці з узгодженим масштабом. Визнач валюту та правила округлення. Двійкова арифметика з рухомою комою може спричиняти похибки.",
+    "criteria": [
+      "Exact decimal or integer minor units",
+      "Currency and scale",
+      "Avoid unintended floating-point rounding"
+    ],
+    "criteria_uk": [
+      "Точний decimal або цілі мінімальні одиниці",
+      "Валюта й масштаб",
+      "Уникати ненавмисних похибок floating-point"
+    ]
+  },
+  {
+    "id": "sd-004-comparison-004",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 1,
+    "front": "Why distinguish a business event date from a record creation timestamp?",
+    "front_uk": "Навіщо розрізняти дату бізнес-події та час створення запису?",
+    "back": "A business event may occur before its record is entered. The event date describes when it happened; the creation timestamp describes when the system created the record. Use separate fields when both meanings matter.",
+    "back_uk": "Бізнес-подія може відбутися раніше, ніж її внесуть до системи. Дата події описує, коли вона сталася; час створення — коли система створила запис. Якщо обидва значення важливі, використовуй окремі поля.",
+    "criteria": [
+      "Distinct meanings",
+      "May differ",
+      "Separate fields when needed"
+    ],
+    "criteria_uk": [
+      "Різний зміст",
+      "Можуть відрізнятися",
+      "Окремі поля за потреби"
+    ]
   }
 ]
