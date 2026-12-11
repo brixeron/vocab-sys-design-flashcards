@@ -1080,5 +1080,203 @@
       "Мета захисту та обов'язкове правило",
       "Конкретний приклад контролю доступу"
     ]
+  },
+  {
+    "id": "sd-004-what-001",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What does an HTTP API contract specify?",
+    "front_uk": "Що визначає контракт HTTP API?",
+    "back": "Operations (method and path), inputs, outputs, access rules, error behavior and relevant guarantees.",
+    "back_uk": "Операції (метод і шлях), вхідні та вихідні дані, правила доступу, поведінку при помилках і необхідні гарантії.",
+    "criteria": [
+      "Operations and inputs/outputs",
+      "Access and error behavior"
+    ],
+    "criteria_uk": [
+      "Операції та вхідні/вихідні дані",
+      "Доступ і поведінка при помилках"
+    ]
+  },
+  {
+    "id": "sd-004-what-002",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What does a data model describe?",
+    "front_uk": "Що описує Data Model?",
+    "back": "Entities, attributes, identity, relationships and constraints needed to store and retrieve information.",
+    "back_uk": "Сутності, атрибути, ідентичність, зв'язки та обмеження, потрібні для збереження й отримання інформації.",
+    "criteria": [
+      "Entities and attributes",
+      "Identity, relationships and constraints"
+    ],
+    "criteria_uk": [
+      "Сутності й атрибути",
+      "Ідентичність, зв'язки та обмеження"
+    ]
+  },
+  {
+    "id": "sd-004-comparison-001",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 1,
+    "front": "How do a primary key and a foreign key differ?",
+    "front_uk": "Чим відрізняються Primary Key та Foreign Key?",
+    "back": "A primary key uniquely identifies a row. A foreign key enforces a valid reference to a key in a related table (or the same table).",
+    "back_uk": "Primary Key однозначно ідентифікує рядок. Foreign Key забезпечує коректне посилання на ключ пов'язаної (або тієї самої) таблиці.",
+    "criteria": [
+      "Unique row identity",
+      "Reference integrity"
+    ],
+    "criteria_uk": [
+      "Унікальна ідентичність рядка",
+      "Цілісність посилання"
+    ]
+  },
+  {
+    "id": "sd-004-what-003",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What is an access pattern?",
+    "front_uk": "Що таке Access Pattern?",
+    "back": "A recurring way an application reads or writes data, including which records it needs, by which key or filter and in what order if relevant.",
+    "back_uk": "Типова операція читання чи запису: які записи потрібні, за яким ключем або фільтром та, за потреби, у якому порядку.",
+    "criteria": [
+      "Read or write operation",
+      "Key/filter and relevant ordering"
+    ],
+    "criteria_uk": [
+      "Операція читання чи запису",
+      "Ключ/фільтр та потрібний порядок"
+    ]
+  },
+  {
+    "id": "sd-004-why-001",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why does a foreign key not replace authorization?",
+    "front_uk": "Чому Foreign Key не замінює авторизацію?",
+    "back": "It validates a reference, not the identity or access rights of the actor making a request. Apply the access policy using verified identity before allowing the operation.",
+    "back_uk": "Він перевіряє коректність посилання, а не особу чи права того, хто надіслав запит. Перед дозволом операції застосуй правила доступу на основі перевіреної особи.",
+    "criteria": [
+      "Reference integrity is different from access control",
+      "Enforce permissions using verified identity"
+    ],
+    "criteria_uk": [
+      "Цілісність посилання відрізняється від контролю доступу",
+      "Перевіряти права на основі підтвердженої особи"
+    ]
+  },
+  {
+    "id": "sd-004-how-001",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 1,
+    "front": "How do you derive a minimal API from requirements?",
+    "front_uk": "Як вивести мінімальний API з вимог?",
+    "back": "Identify use cases and actors; define an operation for each, its inputs, successful response, access policy and expected failures.",
+    "back_uk": "Визнач use cases та actors; для кожного опиши операцію, вхідні дані, успішну відповідь, правила доступу та очікувані помилки.",
+    "criteria": [
+      "Use cases and actors",
+      "Operations and inputs/outputs",
+      "Access and failures"
+    ],
+    "criteria_uk": [
+      "Use cases та actors",
+      "Операції й вхідні/вихідні дані",
+      "Доступ і помилки"
+    ]
+  },
+  {
+    "id": "sd-004-how-002",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How do requirements guide a relational data model?",
+    "front_uk": "Як вимоги визначають реляційну модель даних?",
+    "back": "Identify entities, required fields and keys, relationships and constraints; verify that the expected read/write access patterns can be supported.",
+    "back_uk": "Визнач сутності, необхідні поля та ключі, зв'язки й обмеження; перевір, що модель підтримує очікувані операції читання та запису.",
+    "criteria": [
+      "Entities and keys",
+      "Relationships and constraints",
+      "Access patterns"
+    ],
+    "criteria_uk": [
+      "Сутності та ключі",
+      "Зв'язки й обмеження",
+      "Access patterns"
+    ]
+  },
+  {
+    "id": "sd-004-scenario-001",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "SCENARIO",
+    "difficulty": 1,
+    "front": "A member creates a private reading-list entry. What should the API specify besides the request body?",
+    "front_uk": "Учасник створює приватний запис списку читання. Що має визначати API окрім тіла запиту?",
+    "back": "The operation, authentication and authorization, success response after the agreed persistence requirement is met, invalid-input and other failure responses.",
+    "back_uk": "Операцію, автентифікацію й авторизацію, успішну відповідь після виконання вимоги збереження, відповіді при некоректному вводі та інших помилках.",
+    "criteria": [
+      "Operation and access policy",
+      "Success and persistence",
+      "Failure responses"
+    ],
+    "criteria_uk": [
+      "Операція та правила доступу",
+      "Успіх і збереження",
+      "Відповіді при помилках"
+    ]
+  },
+  {
+    "id": "sd-004-comparison-002",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "What distinguishes an API representation from a database schema?",
+    "front_uk": "Чим представлення API відрізняється від схеми БД?",
+    "back": "The API defines what clients can exchange and rely on; the database schema defines stored data and integrity rules. They may differ; expose only fields required by the contract.",
+    "back_uk": "API визначає обмін даними та гарантії для клієнта; схема БД визначає збережені дані й правила цілісності. Вони можуть відрізнятися; повертай тільки поля контракту.",
+    "criteria": [
+      "External contract versus stored structure",
+      "Do not expose unnecessary fields"
+    ],
+    "criteria_uk": [
+      "Зовнішній контракт і структура зберігання",
+      "Не відкривати зайві поля"
+    ]
+  },
+  {
+    "id": "sd-004-when-001",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "WHEN",
+    "difficulty": 2,
+    "front": "When should you optimize a data model for an access pattern?",
+    "front_uk": "Коли оптимізувати модель даних під Access Pattern?",
+    "back": "When requirements or representative measurements show that the current model cannot meet an important access pattern within its targets. Compare read benefit with write and maintenance costs.",
+    "back_uk": "Коли вимоги або репрезентативні вимірювання показують, що поточна модель не забезпечує важливу операцію з потрібною якістю. Порівняй користь для читання з витратами на запис і підтримку.",
+    "criteria": [
+      "Requirement or evidence",
+      "Access pattern target",
+      "Read/write and maintenance trade-off"
+    ],
+    "criteria_uk": [
+      "Вимога або докази",
+      "Ціль операції",
+      "Компроміс читання/запису й підтримки"
+    ]
   }
 ]
