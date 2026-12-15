@@ -1846,5 +1846,68 @@
       "Особа відрізняється від дозволу на ресурс",
       "Backend забезпечує правила доступу"
     ]
+  },
+  {
+    "id": "sd-003-comparison-005",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How do API gateway routing and load balancing differ conceptually?",
+    "front_uk": "Чим концептуально відрізняються маршрутизація API Gateway та Load Balancing?",
+    "back": "Gateway routing commonly selects the intended service and applies API policies. Load balancing selects an eligible target, often an instance of that service. One component may implement both roles.",
+    "back_uk": "Маршрутизація Gateway зазвичай обирає потрібний сервіс і застосовує політики API. Load Balancing обирає придатну ціль, часто екземпляр цього сервісу. Один компонент може виконувати обидві ролі.",
+    "criteria": [
+      "Service selection versus instance selection",
+      "API policies",
+      "Roles may overlap"
+    ],
+    "criteria_uk": [
+      "Вибір сервісу проти вибору екземпляра",
+      "Політики API",
+      "Ролі можуть перетинатися"
+    ]
+  },
+  {
+    "id": "sd-003-when-003",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHEN",
+    "difficulty": 2,
+    "front": "Can an HTTP-aware load balancer be sufficient for several different backend APIs?",
+    "front_uk": "Чи може Load Balancer, який розуміє HTTP, бути достатнім для кількох різних Backend API?",
+    "back": "Yes, if path or host routing and target-group balancing meet the requirements. Add separate gateway functionality only for policies or API management needs not already met.",
+    "back_uk": "Так, якщо маршрутизація за шляхом або hostname та балансування в групах цілей виконують вимоги. Окремі функції Gateway додавай лише для потреб політик або керування API, яких поточне рішення не покриває.",
+    "criteria": [
+      "HTTP-aware routing to appropriate groups",
+      "Balance within group",
+      "Separate gateway justified by unmet requirements"
+    ],
+    "criteria_uk": [
+      "HTTP-маршрутизація до відповідних груп",
+      "Балансування всередині групи",
+      "Окремий Gateway за невиконаних вимог"
+    ]
+  },
+  {
+    "id": "sd-003-why-006",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why can a monolith need load balancing while a microservice deployment may not need a separate load balancer?",
+    "front_uk": "Чому моноліту може знадобитися балансування, а мікросервісам — не обов'язково окремий Load Balancer?",
+    "back": "Balancing addresses distribution among eligible targets, not the number of logical services. Multiple monolith instances may need traffic distribution; a single instance per service may only need routing. Existing gateway or infrastructure can already provide balancing.",
+    "back_uk": "Балансування розподіляє трафік між придатними цілями, а не визначається кількістю логічних сервісів. Кілька екземплярів моноліту можуть потребувати розподілу трафіку; по одному екземпляру різних сервісів може потребувати лише маршрутизації. Балансування вже може забезпечувати Gateway або інфраструктура.",
+    "criteria": [
+      "Logical service count is not instance count",
+      "Monolith can have multiple instances",
+      "Existing infrastructure may balance"
+    ],
+    "criteria_uk": [
+      "Кількість сервісів не дорівнює кількості екземплярів",
+      "Моноліт може мати кілька екземплярів",
+      "Балансування може вже забезпечувати інфраструктура"
+    ]
   }
 ]
