@@ -1766,5 +1766,85 @@
       "Приховати існування ресурсу",
       "Послідовна політика та реальна перевірка доступу"
     ]
+  },
+  {
+    "id": "sd-003-comparison-004",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How does an API differ from an API gateway?",
+    "front_uk": "Чим API відрізняється від API Gateway?",
+    "back": "An API is an interface and contract; an API gateway is a component that receives and forwards API traffic and may enforce shared policies. An application can expose an API without a separate gateway.",
+    "back_uk": "API — інтерфейс і контракт; API Gateway — компонент, який приймає та передає API-запити й може застосовувати спільні політики. Застосунок може надавати API без окремого gateway.",
+    "criteria": [
+      "Interface versus component",
+      "Gateway forwards traffic",
+      "Separate gateway is optional"
+    ],
+    "criteria_uk": [
+      "Інтерфейс проти компонента",
+      "Gateway передає трафік",
+      "Окремий gateway необов'язковий"
+    ]
+  },
+  {
+    "id": "sd-003-when-002",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHEN",
+    "difficulty": 2,
+    "front": "What requirements can justify adding an API gateway?",
+    "front_uk": "Які вимоги можуть виправдати введення API Gateway?",
+    "back": "A stable public endpoint for multiple internal APIs, centralized token checks or request-rate policies can justify a gateway. A single backend may also benefit. Neither user count nor microservice count alone determines the decision.",
+    "back_uk": "Стабільна публічна адреса для кількох внутрішніх API, централізовані перевірки токенів або обмеження частоти запитів можуть виправдати gateway. Користь можлива й з одним Backend. Самої кількості користувачів чи сервісів недостатньо для рішення.",
+    "criteria": [
+      "Concrete routing or shared-policy need",
+      "Not mandatory for a given service count"
+    ],
+    "criteria_uk": [
+      "Конкретна потреба маршрутизації чи спільної політики",
+      "Не обов'язковий за певної кількості сервісів"
+    ]
+  },
+  {
+    "id": "sd-003-trade-off-002",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "TRADE-OFF",
+    "difficulty": 2,
+    "front": "What costs and risks should be evaluated before introducing an API gateway?",
+    "front_uk": "Які витрати й ризики слід оцінити перед введенням API Gateway?",
+    "back": "It can simplify public routing and common policies, but adds a network hop, configuration, operating cost and potential bottleneck or failure dependency. Measure end-to-end performance and assess availability against the benefit.",
+    "back_uk": "Gateway може спростити публічну маршрутизацію й спільні політики, але додає мережевий крок, конфігурацію, витрати та потенційне вузьке місце або залежність від відмови. Перевір наскрізну продуктивність і доступність порівняно з користю.",
+    "criteria": [
+      "Concrete benefit",
+      "Additional costs and failure risk",
+      "Verify requirements"
+    ],
+    "criteria_uk": [
+      "Конкретна користь",
+      "Додаткові витрати та ризик відмови",
+      "Перевірка вимог"
+    ]
+  },
+  {
+    "id": "sd-003-why-005",
+    "topic_id": "sd-003",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why does validating a caller's token at a gateway not establish permission to access every resource?",
+    "front_uk": "Чому перевірка токена на Gateway не означає дозволу на доступ до всіх ресурсів?",
+    "back": "Authentication establishes a verified identity; object-level authorization depends on the requested resource and action. The backend must enforce the resource policy using trusted identity, not arbitrary client-supplied headers.",
+    "back_uk": "Автентифікація встановлює перевірену особу; авторизація залежить від конкретного ресурсу та дії. Backend має забезпечувати політику доступу на основі довіреної ідентичності, а не довільних заголовків клієнта.",
+    "criteria": [
+      "Identity differs from resource permission",
+      "Backend enforces resource policy"
+    ],
+    "criteria_uk": [
+      "Особа відрізняється від дозволу на ресурс",
+      "Backend забезпечує правила доступу"
+    ]
   }
 ]
