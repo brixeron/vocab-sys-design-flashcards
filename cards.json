@@ -1543,5 +1543,106 @@
       "Порівняння змін",
       "Перевірка результату"
     ]
+  },
+  {
+    "id": "sd-004-why-002",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "WHY",
+    "difficulty": 2,
+    "front": "Why does a mandatory relationship usually require NOT NULL in addition to a foreign key?",
+    "front_uk": "Чому обов'язковий зв'язок зазвичай потребує NOT NULL на додачу до Foreign Key?",
+    "back": "A single-column foreign key validates a non-null reference but normally permits NULL. NOT NULL requires a reference to be present; the foreign key requires it to refer to an existing key.",
+    "back_uk": "Одноколонковий Foreign Key перевіряє ненульове посилання, але зазвичай дозволяє NULL. NOT NULL вимагає наявності посилання, а FK — існування відповідного ключа.",
+    "criteria": [
+      "Foreign key can permit NULL",
+      "NOT NULL requires the reference",
+      "Foreign key validates its target"
+    ],
+    "criteria_uk": [
+      "FK може дозволяти NULL",
+      "NOT NULL вимагає посилання",
+      "FK перевіряє ціль посилання"
+    ]
+  },
+  {
+    "id": "sd-004-how-003",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How can PostgreSQL restrict a required text field to a small set of values?",
+    "front_uk": "Як у PostgreSQL обмежити обов'язкове текстове поле невеликим набором значень?",
+    "back": "Use TEXT NOT NULL with CHECK (column IN (...)). CHECK rejects values outside the allowed set; NOT NULL separately prevents missing values.",
+    "back_uk": "Використовуй TEXT NOT NULL разом із CHECK (column IN (...)). CHECK відхиляє значення поза набором, а NOT NULL окремо забороняє відсутнє значення.",
+    "criteria": [
+      "Membership check",
+      "NOT NULL for mandatory values"
+    ],
+    "criteria_uk": [
+      "Перевірка належності до набору",
+      "NOT NULL для обов'язкового поля"
+    ]
+  },
+  {
+    "id": "sd-004-comparison-005",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How do a PostgreSQL ENUM and TEXT with CHECK differ for a fixed set of labels?",
+    "front_uk": "Чим PostgreSQL ENUM відрізняється від TEXT з CHECK для фіксованого набору значень?",
+    "back": "ENUM is a named data type with defined labels. TEXT with CHECK is a text column with a constraint. Either can enforce membership; choose based on reuse, evolution and schema maintenance.",
+    "back_uk": "ENUM — іменований тип даних із визначеними значеннями. TEXT з CHECK — текстове поле з обмеженням. Обидва можуть перевіряти належність до набору; враховуй повторне використання, зміни й підтримку схеми.",
+    "criteria": [
+      "Named type versus text constraint",
+      "Both constrain allowed values",
+      "Evolution and reuse"
+    ],
+    "criteria_uk": [
+      "Іменований тип проти обмеження тексту",
+      "Обидва обмежують набір",
+      "Зміни й повторне використання"
+    ]
+  },
+  {
+    "id": "sd-004-trade-off-002",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "TRADE-OFF",
+    "difficulty": 2,
+    "front": "When is ON DELETE CASCADE appropriate for dependent records?",
+    "front_uk": "Коли ON DELETE CASCADE доречний для залежних записів?",
+    "back": "Use it when dependent records should be deleted with their parent according to the agreed lifecycle. If dependent records must survive or block deletion, choose a different policy. A foreign key alone does not determine business retention.",
+    "back_uk": "Застосовуй, коли залежні записи за узгодженими правилами мають видалятися разом із батьківським. Якщо записи мають зберегтися або блокувати видалення, обери іншу політику. Сам FK не визначає правила зберігання.",
+    "criteria": [
+      "Automatic dependent deletion",
+      "Business lifecycle and retention",
+      "Alternative when deletion is not intended"
+    ],
+    "criteria_uk": [
+      "Автоматичне видалення залежних записів",
+      "Життєвий цикл і зберігання",
+      "Альтернатива, якщо видалення небажане"
+    ]
+  },
+  {
+    "id": "sd-004-comparison-006",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 1,
+    "front": "How does a column DEFAULT differ from a CHECK or NOT NULL constraint?",
+    "front_uk": "Чим DEFAULT поля відрізняється від CHECK або NOT NULL?",
+    "back": "DEFAULT supplies a value when the insert uses the default or omits the column. It does not validate all supplied values. Constraints enforce permitted values or mandatory presence.",
+    "back_uk": "DEFAULT підставляє значення, коли вставка використовує default або пропускає поле. Він не перевіряє всі передані значення. Constraints забезпечують допустимі значення чи обов'язковість.",
+    "criteria": [
+      "Default supplies a value",
+      "Constraints enforce validity"
+    ],
+    "criteria_uk": [
+      "Default підставляє значення",
+      "Constraints перевіряють коректність"
+    ]
   }
 ]
