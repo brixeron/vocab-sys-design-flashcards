@@ -1707,5 +1707,64 @@
       "Успіх без тіла",
       "204 не містить тіла відповіді"
     ]
+  },
+  {
+    "id": "sd-004-comparison-010",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How do 400, 422 and 409 differ when an HTTP operation fails?",
+    "front_uk": "Чим відрізняються 400, 422 та 409 при невдалій HTTP-операції?",
+    "back": "400 indicates a client request error; 422 can identify understood, syntactically valid content whose instructions cannot be processed; 409 indicates a conflict with the current resource state. The API contract defines the precise mapping.",
+    "back_uk": "400 — помилка клієнтського запиту; 422 — зрозумілий, синтаксично правильний вміст, інструкції якого неможливо обробити; 409 — конфлікт із поточним станом ресурсу. Точне зіставлення визначає API contract.",
+    "criteria": [
+      "Client request error",
+      "Unprocessable valid content",
+      "Resource state conflict"
+    ],
+    "criteria_uk": [
+      "Помилка запиту",
+      "Неможливість обробки коректного за синтаксисом вмісту",
+      "Конфлікт стану ресурсу"
+    ]
+  },
+  {
+    "id": "sd-004-comparison-011",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How do 401 and 403 differ in an HTTP API?",
+    "front_uk": "Чим відрізняються 401 та 403 в HTTP API?",
+    "back": "401 indicates missing or invalid authentication credentials and requires an applicable WWW-Authenticate challenge. 403 indicates that the server understands the request but refuses it, for example because permissions are insufficient.",
+    "back_uk": "401 означає відсутні або недійсні дані автентифікації та потребує відповідного WWW-Authenticate challenge. 403 означає, що сервер розуміє запит, але відмовляє, наприклад через недостатні права.",
+    "criteria": [
+      "401: valid credentials missing",
+      "403: refusal or insufficient permissions"
+    ],
+    "criteria_uk": [
+      "401: немає дійсних даних автентифікації",
+      "403: відмова або недостатні права"
+    ]
+  },
+  {
+    "id": "sd-004-comparison-012",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "Why might an API return 404 rather than 403 for a protected resource?",
+    "front_uk": "Чому API може повертати 404 замість 403 для захищеного ресурсу?",
+    "back": "404 can hide whether a protected resource exists. Apply the same non-disclosure policy consistently and still enforce authorization; a response code alone cannot protect data.",
+    "back_uk": "404 може приховати факт існування захищеного ресурсу. Послідовно застосовуй політику нерозкриття й перевіряй права; код відповіді сам по собі не захищає дані.",
+    "criteria": [
+      "Hide resource existence",
+      "Consistent policy and actual access enforcement"
+    ],
+    "criteria_uk": [
+      "Приховати існування ресурсу",
+      "Послідовна політика та реальна перевірка доступу"
+    ]
   }
 ]
