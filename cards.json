@@ -1644,5 +1644,68 @@
       "Default підставляє значення",
       "Constraints перевіряють коректність"
     ]
+  },
+  {
+    "id": "sd-004-comparison-007",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 1,
+    "front": "What is the usual role of path and query parameters in a resource-oriented HTTP API?",
+    "front_uk": "Яка типова роль path і query parameters у resource-oriented HTTP API?",
+    "back": "A path commonly identifies a particular resource; query parameters commonly filter or refine a collection. Both can contribute to resource identification; this is a design convention, not a mandatory HTTP rule.",
+    "back_uk": "Path зазвичай ідентифікує конкретний ресурс, query parameters — фільтрують або уточнюють вибірку. Обидві частини можуть ідентифікувати ресурс; це домовленість дизайну, не обов'язкове правило HTTP.",
+    "criteria": [
+      "Resource path",
+      "Collection refinement",
+      "Convention, not a protocol restriction"
+    ],
+    "criteria_uk": [
+      "Адреса ресурсу",
+      "Уточнення вибірки",
+      "Домовленість, а не обмеження протоколу"
+    ]
+  },
+  {
+    "id": "sd-004-comparison-008",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 1,
+    "front": "How do PATCH and PUT differ in their intended HTTP semantics?",
+    "front_uk": "Чим відрізняються PATCH та PUT за семантикою HTTP?",
+    "back": "PATCH applies a described change to a resource, according to the agreed patch format. PUT supplies the intended replacement representation. Define how omitted fields are handled.",
+    "back_uk": "PATCH застосовує описану зміну ресурсу за узгодженим форматом. PUT передає бажане представлення для заміни. Визнач поведінку пропущених полів.",
+    "criteria": [
+      "Partial modification semantics",
+      "Replacement semantics",
+      "Agreed format and omitted fields"
+    ],
+    "criteria_uk": [
+      "Семантика часткової зміни",
+      "Семантика заміни",
+      "Узгоджений формат і пропущені поля"
+    ]
+  },
+  {
+    "id": "sd-004-comparison-009",
+    "topic_id": "sd-004",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 1,
+    "front": "When can a successful update return 200 OK versus 204 No Content?",
+    "front_uk": "Коли успішне оновлення може повертати 200 OK або 204 No Content?",
+    "back": "Use 200 with a representation when the contract returns information about the result; use 204 when the operation succeeded and no response content is needed. A 204 response has no content.",
+    "back_uk": "Використовуй 200 з представленням, якщо контракт повертає інформацію про результат; 204 — коли операція успішна й тіло відповіді не потрібне. Відповідь 204 не містить тіла.",
+    "criteria": [
+      "Success with result representation",
+      "Success without content",
+      "204 has no response content"
+    ],
+    "criteria_uk": [
+      "Успіх із представленням результату",
+      "Успіх без тіла",
+      "204 не містить тіла відповіді"
+    ]
   }
 ]
