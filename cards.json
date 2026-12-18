@@ -1909,5 +1909,87 @@
       "Моноліт може мати кілька екземплярів",
       "Балансування може вже забезпечувати інфраструктура"
     ]
+  },
+  {
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "id": "sd-001-what-004",
+    "type": "WHAT",
+    "difficulty": 1,
+    "front": "What is an architecturally significant requirement (ASR)?",
+    "front_uk": "Що таке Architecturally Significant Requirement (ASR)?",
+    "back": "A requirement that materially influences architecture choices. It may describe functionality, quality, a constraint or an invariant; prioritize the requirements that change decisions.",
+    "back_uk": "Вимога, що суттєво впливає на допустимі архітектурні рішення. Це може бути функціональність, якість, обмеження чи інваріант; пріоритезуй вимоги, що змінюють рішення.",
+    "criteria": [
+      "Material influence on architecture",
+      "May be functional, quality-related or a constraint"
+    ],
+    "criteria_uk": [
+      "Суттєвий вплив на архітектуру",
+      "Може стосуватися функцій, якості чи обмежень"
+    ]
+  },
+  {
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "id": "sd-001-how-005",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How can a quality attribute scenario make a vague requirement testable?",
+    "front_uk": "Як Quality Attribute Scenario робить нечітку вимогу до якості перевірюваною?",
+    "back": "Specify the stimulus source, stimulus, affected artifact, environment, response and measurable response criterion. Example: at peak 300 RPS, inventory queries return permitted results with p95 ≤ 200 ms.",
+    "back_uk": "Уточни джерело стимулу, стимул, частину системи, умови, очікувану реакцію та вимірюваний критерій. Наприклад: при піку 300 RPS запити до обліку запасів повертають дозволені результати з p95 ≤ 200 ms.",
+    "criteria": [
+      "Trigger and affected part",
+      "Operating conditions",
+      "Expected response and measurable criterion"
+    ],
+    "criteria_uk": [
+      "Подія та відповідна частина системи",
+      "Умови виконання",
+      "Очікувана реакція і вимірюваний критерій"
+    ]
+  },
+  {
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "id": "sd-001-comparison-007",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "What distinguishes requirements that justify a cache from those that justify a database read replica?",
+    "front_uk": "Чим відрізняються вимоги, що обґрунтовують Cache, від вимог для Read Replica?",
+    "back": "A cache may help repeated or expensive reads if its freshness and access rules can be met. A read replica may distribute database read load when one instance lacks capacity and lag is acceptable for those reads. Compare the bottleneck and test the benefit; a high read ratio alone is insufficient.",
+    "back_uk": "Кеш може допомогти при повторних чи дорогих читаннях, якщо виконує вимоги актуальності й доступу. Read Replica може розподілити читання БД, коли потужності одного екземпляра бракує і затримка реплікації для цих читань допустима. Порівняй вузьке місце та перевір користь; високої частки читань недостатньо.",
+    "criteria": [
+      "Cache: reuse or expensive reads and freshness",
+      "Replica: database read bottleneck and lag tolerance",
+      "Measure benefit; read ratio alone is insufficient"
+    ],
+    "criteria_uk": [
+      "Кеш: повторне або дороге читання й актуальність",
+      "Репліка: bottleneck читання БД і допустимість lag",
+      "Перевірити виграш; частки читань недостатньо"
+    ]
+  },
+  {
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "id": "sd-001-scenario-005",
+    "type": "SCENARIO",
+    "difficulty": 2,
+    "front": "A service receives 420 peak RPS. One instance safely handles 180 RPS at the latency target. Estimate the minimum count to handle peak even after one instance fails.",
+    "front_uk": "Сервіс отримує 420 peak RPS. Один екземпляр безпечно витримує 180 RPS із цільовою latency. Оціни мінімальну кількість екземплярів, якщо пік треба обслужити й після відмови одного.",
+    "back": "ceil(420/180) = 3 healthy instances; provision at least 4 to retain 3 after one loss. Assumes approximately even traffic distribution, independent failure and no shared bottleneck. Verify the failure case under load.",
+    "back_uk": "ceil(420/180) = 3 справні екземпляри; щонайменше 4, щоб після втрати одного залишилися 3. Припущення: приблизно рівномірний розподіл трафіку, незалежна відмова та відсутність спільного bottleneck. Перевір відмову під навантаженням.",
+    "criteria": [
+      "Correct ceiling for peak load",
+      "One additional instance for tolerated failure",
+      "Assumptions and verification"
+    ],
+    "criteria_uk": [
+      "Правильне округлення вгору для піку",
+      "Додатковий екземпляр для допустимої відмови",
+      "Припущення та перевірка"
+    ]
   }
 ]
