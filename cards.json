@@ -1991,5 +1991,26 @@
       "Додатковий екземпляр для допустимої відмови",
       "Припущення та перевірка"
     ]
+  },
+  {
+    "id": "sd-005-how-002",
+    "topic_id": "sd-005",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How does Attribute-Driven Design (ADD) connect requirements to architecture decisions?",
+    "front_uk": "Як Attribute-Driven Design (ADD) пов'язує вимоги з архітектурними рішеннями?",
+    "back": "Identify and prioritize architecturally significant requirements, choose design concepts that address them, assign responsibilities and interfaces, and check the requirements again. Iterate when a gap or changed assumption is found.",
+    "back_uk": "Визнач і пріоритезуй архітектурно значущі вимоги, обери рішення для них, розподіли відповідальності та визнач інтерфейси, після чого повторно перевір вимоги. Повтори цикл, якщо виявлено прогалину чи змінилося припущення.",
+    "criteria": [
+      "Prioritized architecturally significant requirements",
+      "Design choices, responsibilities and interfaces",
+      "Iteration and requirements verification"
+    ],
+    "criteria_uk": [
+      "Пріоритезовані архітектурно значущі вимоги",
+      "Рішення, відповідальності та інтерфейси",
+      "Ітерація і перевірка вимог"
+    ]
   }
 ]
