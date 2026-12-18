@@ -2012,5 +2012,26 @@
       "Рішення, відповідальності та інтерфейси",
       "Ітерація і перевірка вимог"
     ]
+  },
+  {
+    "id": "sd-002-comparison-004",
+    "topic_id": "sd-002",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How is a data consistency requirement different from a business invariant?",
+    "front_uk": "Чим вимога до Consistency даних відрізняється від бізнес-інваріанта?",
+    "back": "Consistency specifies permitted observations and changes, such as which version a subsequent read may return. An invariant is a business correctness rule that must hold in every permitted state or operation, for example available inventory cannot be negative. The two can overlap, yet a freshness guarantee alone does not enforce the business rule.",
+    "back_uk": "Consistency визначає допустимі спостереження та зміни, наприклад яку версію може побачити наступне читання. Інваріант — правило бізнес-коректності для кожного допустимого стану чи операції, наприклад доступний залишок товару не може бути від'ємним. Категорії можуть перетинатися, але гарантія актуальності сама по собі не захищає бізнес-правило.",
+    "criteria": [
+      "Consistency: allowed observations or changes",
+      "Invariant: mandatory business correctness",
+      "Can overlap; freshness alone is insufficient"
+    ],
+    "criteria_uk": [
+      "Consistency: допустимі спостереження чи зміни",
+      "Інваріант: обов'язкове правило бізнес-коректності",
+      "Можуть перетинатися; самої актуальності недостатньо"
+    ]
   }
 ]
