@@ -2033,5 +2033,28 @@
       "Інваріант: обов'язкове правило бізнес-коректності",
       "Можуть перетинатися; самої актуальності недостатньо"
     ]
+  },
+  {
+    "id": "sd-001-how-006",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How do you establish and agree the scope of an unfamiliar system before design?",
+    "front_uk": "Як визначити й погодити scope незнайомої системи перед проєктуванням?",
+    "back": "Clarify the business goal and who interacts with the system. Identify the essential capabilities needed for the goal; explicitly propose excluded capabilities and external responsibilities. Confirm both boundaries with the stakeholder or interviewer before selecting components.",
+    "back_uk": "Уточни бізнес-мету та хто взаємодіє із системою (actors). Визнач основні можливості, потрібні для досягнення мети; явно запропонуй виключені можливості та зовнішні відповідальності. Погодь обидві межі із замовником або інтерв’юером до вибору компонентів.",
+    "criteria": [
+      "Business goal",
+      "Actors",
+      "Essential in-scope capabilities",
+      "Explicit exclusions and agreement"
+    ],
+    "criteria_uk": [
+      "Бізнес-мета",
+      "Actors (учасники)",
+      "Основні можливості In Scope",
+      "Явні виключення та погодження"
+    ]
   }
 ]
