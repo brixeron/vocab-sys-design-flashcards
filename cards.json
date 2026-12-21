@@ -2056,5 +2056,26 @@
       "Основні можливості In Scope",
       "Явні виключення та погодження"
     ]
+  },
+  {
+    "id": "sd-001-comparison-008",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "COMPARISON",
+    "difficulty": 2,
+    "front": "How does scope differ from functional requirements, and can a capability appear in both?",
+    "front_uk": "Чим Scope відрізняється від Functional Requirements і чи може одна можливість належати до обох?",
+    "back": "Scope establishes what the design includes or excludes; FR specifies the required behavior of included capabilities. For example, document sharing may be in scope, while an FR specifies that an owner can grant another user view access. A high-level behavior may serve both purposes; refine it when eliciting FR rather than inventing a separate feature.",
+    "back_uk": "Scope визначає, що входить до дизайну й що виключено; FR визначають необхідну поведінку включених можливостей. Наприклад, спільний доступ до документів може бути In Scope, а FR вказує, що власник може надати іншому користувачеві доступ на перегляд. Опис поведінки високого рівня може виконувати обидві ролі: уточни його під час збору FR, а не вигадуй окрему функцію.",
+    "criteria": [
+      "Scope: included and excluded capabilities",
+      "FR: required behavior",
+      "Categories may overlap; refine included behavior"
+    ],
+    "criteria_uk": [
+      "Scope: включені та виключені можливості",
+      "FR: необхідна поведінка",
+      "Категорії можуть перетинатися; деталізуємо включену поведінку"
+    ]
   }
 ]
