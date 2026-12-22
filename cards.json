@@ -2077,5 +2077,30 @@
       "FR: необхідна поведінка",
       "Категорії можуть перетинатися; деталізуємо включену поведінку"
     ]
+  },
+  {
+    "id": "sd-001-how-007",
+    "topic_id": "sd-001",
+    "section": "Fundamentals",
+    "type": "HOW",
+    "difficulty": 2,
+    "front": "How do you derive functional requirements from an agreed scope without prematurely selecting an API or database?",
+    "front_uk": "Як отримати функціональні вимоги з погодженого Scope, не переходячи передчасно до вибору API чи БД?",
+    "back": "For each included capability identify the actor and use cases. For each important use case agree the action, necessary input information, expected observable result, applicable business rules or preconditions, and relevant alternative or rejection behavior. Record the required behavior independently of implementation; confirm ambiguous cases with the stakeholder.",
+    "back_uk": "Для кожної включеної можливості визнач актора та сценарії використання. Для кожного важливого сценарію погодь дію, необхідні вхідні дані, очікуваний спостережуваний результат, застосовні бізнес-правила або передумови й важливі альтернативні сценарії чи відхилення. Фіксуй потрібну поведінку незалежно від реалізації; уточнюй неоднозначності із замовником.",
+    "criteria": [
+      "Actor and use cases",
+      "Action and required inputs",
+      "Observable expected outcome",
+      "Relevant rules and alternatives",
+      "No premature implementation decisions"
+    ],
+    "criteria_uk": [
+      "Actor та сценарії використання",
+      "Дія та потрібні вхідні дані",
+      "Спостережуваний очікуваний результат",
+      "Важливі правила та альтернативні сценарії",
+      "Без передчасних рішень реалізації"
+    ]
   }
 ]
